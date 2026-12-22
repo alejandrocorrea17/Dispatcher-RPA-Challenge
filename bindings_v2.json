@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Asset InputfilePath",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "Camptek.InputFilePath",
+      "id": "assetCamptek.InputFilePathCamptekFalseInputFilePathFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "Camptek",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "InputFilePath",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Asset InputSheetName",
+      "activityId": "GetRobotAsset_2",
+      "resource": "asset",
+      "key": "Camptek.InputSheetName",
+      "id": "assetCamptek.InputSheetNameCamptekFalseInputSheetNameFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "Camptek",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "InputSheetName",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Add Queue Item RPA_Challenge",
+      "activityId": "AddQueueItem_2",
+      "resource": "queue",
+      "key": "Camptek.RPA_Challenge",
+      "id": "queueCamptek.RPA_ChallengeCamptekFalseRPA_ChallengeFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "Camptek",
+          "isExpression": false,
+          "displayName": "Folder Path"
+        },
+        "name": {
+          "defaultValue": "RPA_Challenge",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}
